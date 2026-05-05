@@ -1,14 +1,14 @@
 //
-//  A3App.swift
+//  ChefOSApp.swift
 //  A3
 //
-//  Created by Zain Bilal on 4/5/26.
+//  Created by Swinzal Taneja on 02/05/26.
 //
 
 import SwiftUI
 
 @main
-struct A3App: App {
+struct ChefOSApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

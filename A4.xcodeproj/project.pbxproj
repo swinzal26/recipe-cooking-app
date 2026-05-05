@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		76BEA8BD2F83221C007AE16E /* A3.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = A3.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		76BEA8BD2F83221C007AE16E /* A4.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = A4.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		76BEA8BF2F83221C007AE16E /* A3 */ = {
+		76BEA8BF2F83221C007AE16E /* A4 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = A3;
+			path = A4;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		76BEA8B42F83221C007AE16E = {
 			isa = PBXGroup;
 			children = (
-				76BEA8BF2F83221C007AE16E /* A3 */,
+				76BEA8BF2F83221C007AE16E /* A4 */,
 				76BEA8BE2F83221C007AE16E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		76BEA8BE2F83221C007AE16E /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				76BEA8BD2F83221C007AE16E /* A3.app */,
+				76BEA8BD2F83221C007AE16E /* A4.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		76BEA8BC2F83221C007AE16E /* A3 */ = {
+		76BEA8BC2F83221C007AE16E /* A4 */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 76BEA8C82F83221F007AE16E /* Build configuration list for PBXNativeTarget "A3" */;
+			buildConfigurationList = 76BEA8C82F83221F007AE16E /* Build configuration list for PBXNativeTarget "A4" */;
 			buildPhases = (
 				76BEA8B92F83221C007AE16E /* Sources */,
 				76BEA8BA2F83221C007AE16E /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				76BEA8BF2F83221C007AE16E /* A3 */,
+				76BEA8BF2F83221C007AE16E /* A4 */,
 			);
-			name = A3;
+			name = A4;
 			packageProductDependencies = (
 			);
 			productName = A3;
-			productReference = 76BEA8BD2F83221C007AE16E /* A3.app */;
+			productReference = 76BEA8BD2F83221C007AE16E /* A4.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 76BEA8B82F83221C007AE16E /* Build configuration list for PBXProject "A3" */;
+			buildConfigurationList = 76BEA8B82F83221C007AE16E /* Build configuration list for PBXProject "A4" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				76BEA8BC2F83221C007AE16E /* A3 */,
+				76BEA8BC2F83221C007AE16E /* A4 */,
 			);
 		};
 /* End PBXProject section */
@@ -258,6 +258,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -266,6 +267,8 @@
 				PRODUCT_BUNDLE_IDENTIFIER = zainhbilal.A3;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -289,6 +292,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -297,6 +301,8 @@
 				PRODUCT_BUNDLE_IDENTIFIER = zainhbilal.A3;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -309,7 +315,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		76BEA8B82F83221C007AE16E /* Build configuration list for PBXProject "A3" */ = {
+		76BEA8B82F83221C007AE16E /* Build configuration list for PBXProject "A4" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				76BEA8C62F83221F007AE16E /* Debug */,
@@ -318,7 +324,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		76BEA8C82F83221F007AE16E /* Build configuration list for PBXNativeTarget "A3" */ = {
+		76BEA8C82F83221F007AE16E /* Build configuration list for PBXNativeTarget "A4" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				76BEA8C92F83221F007AE16E /* Debug */,
