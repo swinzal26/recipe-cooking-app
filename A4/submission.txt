@@ -1,0 +1,8 @@
+Name: Your Full Name
+NetID: ss4459
+GitHub Repository: git@github.coecis.cornell.edu:cs1998-601-sp26/ss4459-a4.git
+Extra Credit:
++1 : Custom back button
++1 : Stacking filters
++1 : Nesting collection views
++2 : Separate bookmark page
